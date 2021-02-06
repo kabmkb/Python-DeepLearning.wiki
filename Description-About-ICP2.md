@@ -14,6 +14,8 @@ I have used a while loop iteration where the number is checked constantly. If th
 
 Taking text file as input with some words inside it. So in this program, we've written two lines in the text document and read line by line until an empty line is encountered. The words are split by a delimiter and each word is added to the dictionary variable. If a word is already present in the dictionary then the current count is increased by 1 and if it is a new word then it will be added as new in the dictionary.
 
+Video links
+[Video 1](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%201.mp4)
 
 
 
