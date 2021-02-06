@@ -1,7 +1,10 @@
-In Class Programming 2: 
+**In Class Programming 2: **
 
 1. Write a program, which reads the height(feet.) of N students into a list and converts these heights to cm in a separate list: 
-We take input from the user for the N number of students. Here, I've used two different lists, one for height in feet and one for height in Cms. This  
+
+We take input from the user for the N number of students. Here, I've used two different lists, one for height in feet and one for height in Cms. 
+
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP2/Screeshots/First_question.jpeg)
 
 2. Given a non-negative integer num, return the number of steps to reduce it to zero. If the current number is even, you have to divide it by 2, otherwise, you have to subtract 1 from it.
 
