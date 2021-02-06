@@ -10,12 +10,18 @@ We take input from the user for the N number of students. Here, I've used two di
 
 I have used a while loop iteration where the number is checked constantly. If the number is even, it is divided by 2 and if it is odd then it is subtracted by 1. This iteration will stop when the number is reduced to 0.
 
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP2/Screeshots/Third_question(part1).jpeg)
+
 3.Write a python program to find the word count in a file for each line and then print the output. Finally, store the output back to the file.
 
 Taking text file as input with some words inside it. So in this program, we've written two lines in the text document and read line by line until an empty line is encountered. The words are split by a delimiter and each word is added to the dictionary variable. If a word is already present in the dictionary then the current count is increased by 1 and if it is a new word then it will be added as new in the dictionary.
 
+https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP2/Screeshots/Third_question(part1).jpeg
+https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP2/Screeshots/Third_question(part2).jpeg
+
 Video links
-[Video 1](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%201.mp4)
+[Program_1](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%201.mp4)
+[Program_2](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%202.mp4)
+[Program_3](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%203.mp4)
 
-
-
+Conclusion: 
