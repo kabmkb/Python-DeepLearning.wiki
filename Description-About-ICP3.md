@@ -21,4 +21,6 @@ In this program, studied numbers python and learned various commands used in the
 
 ![Image 1](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP3/Screenshots/Third_program.png) 
 
+Video link: [Video link](https://youtu.be/yiPNKDK-CX0)
+
 Conclusion: I learned about classes and how to inherit the properties of one class to another. Used different functions to get average salaries, or showing the details, etc. Learned how to install libraries and import them in the program, created a text document, and written data on that. Also studied NumPy library and was successful in executing the above programs.
