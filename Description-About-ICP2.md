@@ -24,4 +24,4 @@ Video links
 [Program_2](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%202.mp4)
 [Program_3](https://github.com/kabmkb/Python-DeepLearning/blob/main/Program%203.mp4)
 
-Conclusion: 
+Conclusion: Learned about dictionaries, reading, and writing into a file. Programs based on conversions of units from feet to the centimeter, as well as programs involving mathematical calculations. 
