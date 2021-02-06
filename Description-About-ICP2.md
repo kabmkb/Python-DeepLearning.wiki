@@ -1,8 +1,9 @@
 In Class Programming 2: 
 
-1. Write a program, which reads the height(feet.) of N students into a list and converts these heights to cm in a separate list: We take input from the user for the N number of students. Here, I've used two different lists, one for height in feet and one for height in Cms. This  
+1. Write a program, which reads the height(feet.) of N students into a list and converts these heights to cm in a separate list: 
+We take input from the user for the N number of students. Here, I've used two different lists, one for height in feet and one for height in Cms. This  
 
-2. Given a non-negative integer num, return the number of steps to reduce it to zero. If the current number is even, you have to divide it by 2, otherwise, you have to subtract 1 from it.”
+2. Given a non-negative integer num, return the number of steps to reduce it to zero. If the current number is even, you have to divide it by 2, otherwise, you have to subtract 1 from it.
 
 I have used a while loop iteration where the number is checked constantly. If the number is even, it is divided by 2 and if it is odd then it is subtracted by 1. This iteration will stop when the number is reduced to 0.
 
