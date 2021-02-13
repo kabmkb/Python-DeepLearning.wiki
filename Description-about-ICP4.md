@@ -1,1 +1,28 @@
 **Program 1**
+ Find the correlation between ‘survived’ (target column) and ‘sex’ column for the Titanic use case in class.
+ Do you think we should keep this feature?
+Observations: 
+1. Female survival rate is 74.203%
+2. Male survival rate is less than female which is 18.89%
+This gives tells us that we should keep the sex column feature in the case.
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program%201.png)
+
+
+**Program 2**
+Implement Naïve Bayes method using scikit-learn library
+Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd 
+Use train_test_split to create training and testing part
+Evaluate the model on test part using score and 
+classification_report(y_true, y_pred)
+
+First, we importing pandas libraries, to split,the data ,for using  train_test_split we are importing it from sklearn.model_selection
+
+https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program2(1).png
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program2(2).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program2(3).png)
+
+
+**Program 3**
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(1).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(2).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(3).png)
