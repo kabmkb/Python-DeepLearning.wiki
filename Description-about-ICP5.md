@@ -19,4 +19,4 @@ Find top 5 most correlated features to the target label(revenue) and then build 
 
 Ans: We use 5 most correlated feature to the 'revenue' and then build a model with the help of these 5 features. We evaluate this model using R2 score and RMSE score and then compare this with the output from program 2. 
 
-Conclusion: In this ICP I learnt about different functions from libraries like mean_squared_error, r2_score. Used matplotlib library for the plot. Also using linear and multiple regression.
+**Conclusion:** In this ICP I learnt about different functions from libraries like mean_squared_error, r2_score. Used matplotlib library for the plot. Also using linear and multiple regression.
