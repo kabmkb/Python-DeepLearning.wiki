@@ -11,4 +11,12 @@ Ans: In this program program we used libraries like pandas, matplotlib.pyplot, s
 Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
 Evaluate the model using RMSE and R2 score.
 
-Ans: In this program we used library viz., sklearn and imported linear_model, mean_squared_error, r2_score functions from it. 
+Ans: In this program we used library viz., sklearn and imported linear_model, mean_squared_error, r2_score functions from it. Used multiple regression for the given dataset and evaluated model using RMSE score and R2 score.
+
+
+**Program 3:**
+Find top 5 most correlated features to the target label(revenue) and then build a model on top of those 5 features. Evaluate the model using RMSE and R2 score and then compare the result with the RMSE and R2 you achieved in question 2.
+
+Ans: We use 5 most correlated feature to the 'revenue' and then build a model with the help of these 5 features. We evaluate this model using R2 score and RMSE score and then compare this with the output from program 2. 
+
+Conclusion: In this ICP I learnt about different functions from libraries like mean_squared_error, r2_score. Used matplotlib library for the plot. Also using linear and multiple regression.
