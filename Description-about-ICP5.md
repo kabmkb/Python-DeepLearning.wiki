@@ -30,4 +30,6 @@ Ans: We use 5 most correlated feature to the 'revenue' and then build a model wi
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP5/Screenshots/Program3(output_1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP5/Screenshots/Program3(Output_2).png)
 
+[Video: ICP5](https://youtu.be/lokTEaxMvHc)
+
 **Conclusion:** In this ICP I learnt about different functions from libraries like mean_squared_error, r2_score. Used matplotlib library for the plot. Also using linear and multiple regression.
