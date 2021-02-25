@@ -35,4 +35,4 @@ Ans: This is similar to the program 2, but here we've used Support Vector Machin
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(2).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(3).png)
 
-Conclusion: I've learnt 
+Conclusion: I've learnt functions from the different libraries like scikit and pandas. Learnt different types of machine learning's classification algorithms 
