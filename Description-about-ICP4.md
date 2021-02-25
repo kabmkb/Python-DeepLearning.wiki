@@ -1,3 +1,8 @@
+
+**Description:** Usage of different types of libraries like pandas and sklearn for writing the programs. Also, using different types of machine learning classification algorithms for finding the accuracy of the model.
+
+**Objective:** Using scikit and pandas library, also Naive Bayes and SVM classification algorithm and finding relation between features and target. As well as finding the accuracies of both the models and finding out which one is better.
+
 **Program 1**
  Find the correlation between ‘survived’ (target column) and ‘sex’ column for the Titanic use case in class.
  Do you think we should keep this feature?
