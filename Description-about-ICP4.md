@@ -15,7 +15,7 @@ Use train_test_split to create training and testing part
 Evaluate the model on test part using score and 
 classification_report(y_true, y_pred)
 
-First, we importing pandas libraries, to split,the data ,for using  train_test_split we are importing it from sklearn.model_selection
+First, we import pandas libraries, to split,the data , from sklearn library we are using certain functions like metrics, classification_report, GaussianNB, train_test_split. With the help of these functions first we are spliting the data into training and testing then we are using GaussianNB classifier for calculating the accuracy of the model. 
 
 https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program2(1).png
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program2(2).png)
@@ -23,6 +23,16 @@ https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program
 
 
 **Program 3**
+3. Implement linear SVM method using scikit library
+Use the same dataset above
+Use train_test_split to create training and testing part
+Evaluate the model on test part using score and 
+classification_report(y_true, y_pred)
+Which algorithm you got better accuracy? Can you justify why?
+
+Ans: This is similar to the program 2, but here we've used Support Vector Machine's classifier for finding the accuracy of the model. We've used the same libraries like program 2 but one new function called SVC is used. This model gives higher accuracy than the Naive Bayes classifier. The output is shown.
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(2).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP4/Screenshots/Program3(3).png)
+
+Conclusion: I've learnt 
