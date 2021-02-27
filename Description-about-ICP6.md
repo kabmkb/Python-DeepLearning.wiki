@@ -1,4 +1,4 @@
-**Description:** This ICP6 is based on clustering (KMean evaluation), silhouette score for the clustering, feature scaling for removing redundant and irrelevant features and dimension reduction techniques like principal component analysis.
+[Video: ICP6](https://youtu.be/piBx-e91cac)**Description:** This ICP6 is based on clustering (KMean evaluation), silhouette score for the clustering, feature scaling for removing redundant and irrelevant features and dimension reduction techniques like principal component analysis.
 
 **Objective:** To learn concept of clustering and study Kmean in detail, also use of dimension reduction techniques like principal component analysis. 
 
@@ -30,6 +30,6 @@ Visualize the clustering of first bonus question
 **Ans:**
 ![]( https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_3.png)
 
-Video_ICP6
+Video_ICP6[Video: ICP6](https://youtu.be/piBx-e91cac)
 
 **Conclusion:** From this ICP6 I learnt how to build K means model, evaluate using silhouette score, learnt use of new function viz., preprocessing from sklearn library, feature scaling and selection and dimension reduction technique named PCA.  
