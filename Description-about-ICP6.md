@@ -26,8 +26,8 @@ Apply PCA on the same dataset. Apply kMeans algorithm on the PCA result and repo
 **Program 4:**
 Visualize the clustering of first bonus question
 **Ans:**
+![]( https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_3.png)
 
-https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_3.png
 Video_ICP6
 
-**Conclusion:**
+**Conclusion:** From this ICP6 I learnt how to build K means model, evaluate using silhouette score, learnt use of new function viz., preprocessing from sklearn library, feature scaling and selection and dimension reduction technique named PCA.  
