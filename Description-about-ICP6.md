@@ -1,6 +1,6 @@
-**Description:**
+**Description:** This ICP6 is based on clustering (KMean evaluation), silhouette score for the clustering, feature scaling for removing redundant and irrelevant features and dimension reduction techniques like principal component analysis.
 
-**Objective:**
+**Objective:** To learn concept of clustering and study Kmean in detail, also use of dimension reduction techniques like principal component analysis. 
 
 **Program 1:**
 Apply K means clustering in the data set provided below:
@@ -10,19 +10,24 @@ https://umkc.box.com/s/a9lzu9qoqfkbhjwk5nz9m6dyybhl1wqy  (You can find data desc
 •	Calculate the silhouette score for the above clustering
 
 **Ans:**
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output.png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_1.png)
 
 **Program 2:**
 Try feature scaling and then apply KMeans on the scaled features. Did that improve the Silhouette score? If Yes, can you justify why
 **Ans:**
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_2.png)
 
 **Program 3:**
 Apply PCA on the same dataset. Apply kMeans algorithm on the PCA result and report your observation if the silhouette score improved or not?
 **Ans:**
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_2.png)
 
 **Program 4:**
 Visualize the clustering of first bonus question
 **Ans:**
 
+https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP6/Screenshots/Output_3.png
 Video_ICP6
 
 **Conclusion:**
