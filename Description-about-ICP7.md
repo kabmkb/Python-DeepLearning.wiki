@@ -28,6 +28,6 @@ https://en.wikipedia.org/wiki/Google
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP7/Screenshots/ICP7_Program2.png)  
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP7/Screenshots/ICP7_Program2%20(2).png)
 
-**Video link**
+**Video link:** [ICP7](https://youtu.be/INR-qnZzrW0)
 
 **Conclusion:** I learnt about NLP, NLTK library. Steps involved in the Natural language processing viz., tokenization, part of speech tagging, stemming, lemmatization, N-grams and named entity recognition. Text classification steps 1. Dataset preparation 2. Feature engineering (TFIDF features as vector), 3. Model building and then evaluating the model.
