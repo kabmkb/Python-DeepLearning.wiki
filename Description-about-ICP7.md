@@ -23,8 +23,11 @@ https://en.wikipedia.org/wiki/Google
 •	Trigram
 •	Named Entity Recognition
 
-**Solution:**
+**Solution:** Initially, with the help of BeautifulSoup library we imported all of the data which was given on the url mentioned in the question. We used different steps from Natural language processing viz., tokenization, part of speech tagging, stemming, lemmatization, trigrams for characters as well as words and named entity recognition. As the data was huge I ran a program for first 20 lines from the dataset. Below are the attached screenshots for the outputs.
+
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP7/Screenshots/ICP7_Program2.png)  
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP7/Screenshots/ICP7_Program2%20(2).png)
 
 **Video link**
 
-**Conclusion:**
+**Conclusion:** I learnt about NLP, NLTK library. Steps involved in the Natural language processing viz., tokenization, part of speech tagging, stemming, lemmatization, N-grams and named entity recognition. Text classification steps 1. Dataset preparation 2. Feature engineering (TFIDF features as vector), 3. Model building and then evaluating the model.
