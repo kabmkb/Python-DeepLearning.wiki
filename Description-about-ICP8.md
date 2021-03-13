@@ -15,6 +15,8 @@ sc = StandardScaler()
 
 **Solution:** We used keras, sklearn, pandas and numpy libraries. We read the diabetes.csv file, splitted the data into training and testing. Then we created a sequential model added dense layers and then we compiled and evaluated the model by checking it's accuracy. We applied the same process for the breast cancer dataset and checked the accuracy. We normalized the dataset before feeding the data to the model and checked how that changes the accuracy.
  
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP8/Screenshots/ICP8.png)
+
 **Video link**
 
-**Conclusion:**
+**Conclusion:** Learnt about deep learning on keras library, how to create layers with dense function to check the accuracy of the model.
