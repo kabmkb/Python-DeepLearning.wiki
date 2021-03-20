@@ -24,7 +24,7 @@ We've used the Ground truth function and plotted an image of digit 5 as given be
 
 **Program 3:**We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
 
-Used 2 extra layers with sigmoid activation function 
+Used 2 extra layers with sigmoid activation function we get the accuracy as 0.9836 and loss as 0.10329
 
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_3_1.png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_3_2.png)
@@ -33,7 +33,7 @@ Used 2 extra layers with sigmoid activation function
 
 **Program 4:**Run the same code without scaling the images and check the performance?
 
-Below are the screenshots of the program without scaling 
+Below are the screenshots of the program without scaling our accuracy reduces to 0.96979 and loss to 0.1617
 
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_4_1.png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_4_2.png)
