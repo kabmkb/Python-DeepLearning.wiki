@@ -1,4 +1,4 @@
-**Description:** This ICP has has neural networks, activation functions like sigmoid, relu, tanh, cost/loss function, optimization algorithms like gradient descent, learning rate, etc.
+[Video ](https://youtu.be/T20w7b-osGs)**Description:** This ICP has has neural networks, activation functions like sigmoid, relu, tanh, cost/loss function, optimization algorithms like gradient descent, learning rate, etc.
 
 **Objective:** To learn neural network techniques, plot the loss and accuracy for the given data, add different layers with different activation functions, run the given sourcecode without scaling.
 
@@ -40,6 +40,7 @@ Below are the screenshots of the program without scaling our accuracy reduces to
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_op4_1%20(1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_op4_2.png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP9/Screenshots/ICP9_op4_3.png)
-**Video link:**
+
+**Video link:** [Video: ICP9](https://youtu.be/T20w7b-osGs)
 
 **Conclusion:** Learnt about  Neural Network, Back-propagation, Activation Function, Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
