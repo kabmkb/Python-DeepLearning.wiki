@@ -17,6 +17,6 @@ sc = StandardScaler()
  
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP8/Screenshots/ICP8.png)
 
-**Video link**
+**Video link**[Video: ICP8](https://youtu.be/u7NU1MzSkPI)
 
 **Conclusion:** Learnt about deep learning on keras library, how to create layers with dense function to check the accuracy of the model.
