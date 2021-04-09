@@ -2,9 +2,17 @@
 
 **Objective:**
 
-**Problem 1:** In the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
+**Problem 1:** In the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run 
+
+Ans: 1. The no. of neurons in the output layer should be equal to the no. of equivalent unique values in the column label which is equal to 3.
+2. We are given sigmoid as an activation function in the output layer instead we can use softmax because it is the best option for multi-class classification.
+3. Input_dim is nothing but the size of the vocab which is 176488
+
+We've to edit the value of neurons, activation function and add embedding layer where we'll have to prepare data for the vocab size to get the input dimension. 
 
 **Problem 2:** Add embedding layer to the model, did you experience any improvement?
+
+Ans.
 
 **Problem 3:** Apply the code on 20_newsgroup data set we worked in the previous classes
 from sklearn.datasets import fetch_20newsgroups
