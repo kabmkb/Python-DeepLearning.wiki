@@ -39,6 +39,6 @@ Ans: Used fetch_20newsgroups function which returns a list of raw text which is 
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/3%20(2).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_3.png)
 
-**Video link:**
+**Video link:** [Video: ICP_10](https://youtu.be/KceuSqNg2KY)
 
 **Conclusion:** In this ICP I learnt about word embedding, embedding layer in keras, preparing data for embedding also used fetch_20newgroups function with the embedded layers.
