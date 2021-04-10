@@ -14,6 +14,7 @@ Below are the screenshots explaining the sourcecode and the output:
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/1_2.png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/1_3.png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_1.png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_1(1).png)
 
 
 **Problem 2:** Add embedding layer to the model, did you experience any improvement?
@@ -24,14 +25,20 @@ Ans.
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/2%20(2).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_2%20(1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_2%20(2).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/Figure_1.png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/Figure_2.png)
 
 
 **Problem 3:** Apply the code on 20_newsgroup data set we worked in the previous classes
 from sklearn.datasets import fetch_20newsgroups
 newsgroups_train = fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 
-Ans: Used fetch_20newsgroups function which returns a list of raw text
+Ans: Used fetch_20newsgroups function which returns a list of raw text which is fed to feature extractor
+
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/3%20(1).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/3%20(2).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_3.png)
 
 **Video link:**
 
-**Conclusion:** In this ICP I learnt about how to use embedd
+**Conclusion:** In this ICP I learnt about word embedding, embedding layer in keras, preparing data for embedding also used fetch_20newgroups function with the embedded layers.
