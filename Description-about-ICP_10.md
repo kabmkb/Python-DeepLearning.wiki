@@ -1,4 +1,4 @@
-**Description:** This ICP id about embedded layers in detail. We are doing sentiment analysis on the imdb dataset
+**Description:** This ICP id about embedded layers in detail. Sentiment analysis on the imdb dataset is done here.
 
 **Objective:**
 
@@ -9,10 +9,22 @@ Ans: 1. The no. of neurons in the output layer should be equal to the no. of equ
 3. Input_dim is nothing but the size of the vocab which is 176488
 
 We've to edit the value of neurons, activation function and add embedding layer where we'll have to prepare data for the vocab size to get the input dimension. 
+Below are the screenshots explaining the sourcecode and the output:
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/1_1.png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/1_2.png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/1_3.png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_1.png)
+
 
 **Problem 2:** Add embedding layer to the model, did you experience any improvement?
 
 Ans. 
+
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/2%20(1).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/2%20(2).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_2%20(1).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/OP_2%20(2).png)
+
 
 **Problem 3:** Apply the code on 20_newsgroup data set we worked in the previous classes
 from sklearn.datasets import fetch_20newsgroups
