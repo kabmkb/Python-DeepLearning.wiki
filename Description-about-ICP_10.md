@@ -1,4 +1,4 @@
-**Description:**
+**Description:** This ICP id about embedded layers in detail. We are doing sentiment analysis on the imdb dataset
 
 **Objective:**
 
@@ -12,13 +12,14 @@ We've to edit the value of neurons, activation function and add embedding layer 
 
 **Problem 2:** Add embedding layer to the model, did you experience any improvement?
 
-Ans.
+Ans. 
 
 **Problem 3:** Apply the code on 20_newsgroup data set we worked in the previous classes
 from sklearn.datasets import fetch_20newsgroups
 newsgroups_train = fetch_20newsgroups(subset='train', shuffle=True, categories=categories,)
 
+Ans: Used fetch_20newsgroups function which returns a list of raw text
 
 **Video link:**
 
-**Conclusion:** 
+**Conclusion:** In this ICP I learnt about how to use embedd
