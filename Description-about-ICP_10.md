@@ -1,6 +1,6 @@
-**Description:** This ICP id about embedded layers in detail. Sentiment analysis on the imdb dataset is done here.
+**Description:** This ICP is about embedded layers in detail. Sentiment analysis on the imdb dataset is done here.
 
-**Objective:**
+**Objective:** The main objective is to learn how to use embedded layers understand it's function.
 
 **Problem 1:** In the code provided, there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run 
 
