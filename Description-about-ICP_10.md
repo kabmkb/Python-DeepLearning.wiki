@@ -19,7 +19,7 @@ Below are the screenshots explaining the sourcecode and the output:
 
 **Problem 2:** Add embedding layer to the model, did you experience any improvement?
 
-Ans. 
+Ans. The accuracy for the training data kept on increasing while the loss kept on decreasing.
 
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/2%20(1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_10/Screenshots/2%20(2).png)
