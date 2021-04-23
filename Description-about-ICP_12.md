@@ -15,6 +15,7 @@
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_12/Screenshots/2%20(1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_12/Screenshots/2%20(2).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_12/Screenshots/2%20(3).png)
+![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_12/Screenshots/op_2.png)
 
 **Program3:** Apply the code on spam data set available in the source code (text classification on the spam.csv data set)
 **Ans:**
