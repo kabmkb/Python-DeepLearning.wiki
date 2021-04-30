@@ -4,7 +4,7 @@
 
 **Program 1:** Add one more hidden layer to autoencoder
 
-Solution: Here, I've added a hidden layer which helps in decreasing losses from the given sourcecode. The losses decreases from 0.697 to 
+Solution: Here, I've added a hidden layer which helps in decreasing losses from the given sourcecode. The losses decreases from 0.697 to 0.2856
 
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_13/Screenshots/1%20(1).png)
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_13/Screenshots/1%20(2).png)
@@ -44,6 +44,6 @@ Solution: Plots for the model accuracy and model loss for the first 10 epochs.
 ![](https://github.com/kabmkb/Python-DeepLearning/blob/main/ICP_13/Screenshots/op_4_Figure_3.png)
 
 
-**Video:** 
+**Video:** [Video: ICP_13](https://youtu.be/OUiJ-Yd8mag)
 
 **Conclusion:** In this ICP I learnt about use of autoencoders for reducing the dimensions and denoising autoencoders, plotted the data, and model loss & accuracy. 
